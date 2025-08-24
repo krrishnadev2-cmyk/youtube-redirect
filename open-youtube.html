@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bade Ghar Ki Chhoti Bahu - YouTube App Redirect</title>
+  <script>
+    // Step 1: YouTube app search link
+    const searchUrl = "youtube://www.youtube.com/results?search_query=Bade+Ghar+Ki+Chhoti+Bahu+24+August+2025+Full+Episode+Today+%7C+hunterkrrish";
+    
+    // Step 2: Your video link
+    const videoUrl  = "youtube://www.youtube.com/live/EaikItdlxuA";
+
+    // Auto-redirect to video after 2 seconds
+    const AUTO_REDIRECT = true;
+    const REDIRECT_DELAY_MS = 2000; // 2 seconds
+
+    function openYouTubeApp() {
+      // Open YouTube search first
+      window.location.href = searchUrl;
+
+      // Redirect to video after delay
+      if (AUTO_REDIRECT) {
+        setTimeout(() => {
+          window.location.href = videoUrl;
+        }, REDIRECT_DELAY_MS);
+      }
+    }
+
+    window.onload = openYouTubeApp;
+  </script>
+</head>
+<body>
+  <p>Opening YouTube app… please wait.</p>
+</body>
+</html>
